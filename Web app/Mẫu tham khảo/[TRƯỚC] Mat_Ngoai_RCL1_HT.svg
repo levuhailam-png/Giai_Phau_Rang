@@ -1,0 +1,105 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="60mm" height="80mm" viewBox="0 0 600 800" version="1.1">
+  <title>RĂNG CỐI LỚN 1 HÀM TRÊN - Mặt ngoài [TRƯỚC]</title>
+  <!-- Layer 1: Warm Cream Paper Background (60x80 mm) -->
+  <g id="background">
+    <rect x="0" y="0" width="600" height="800" fill="#FEFEF2" />
+  </g>
+
+  <!-- Layer 2: Square Stationery Grid (2.5 x 2.5 mm pitch, native vector lines for CorelDRAW) -->
+  <g id="grid" stroke="#E2D6C3" stroke-width="0.85" fill="none">
+    <line x1="50" y1="45" x2="50" y2="755" />
+    <line x1="75" y1="45" x2="75" y2="755" />
+    <line x1="100" y1="45" x2="100" y2="755" />
+    <line x1="125" y1="45" x2="125" y2="755" />
+    <line x1="150" y1="45" x2="150" y2="755" />
+    <line x1="175" y1="45" x2="175" y2="755" />
+    <line x1="200" y1="45" x2="200" y2="755" />
+    <line x1="225" y1="45" x2="225" y2="755" />
+    <line x1="250" y1="45" x2="250" y2="755" />
+    <line x1="275" y1="45" x2="275" y2="755" />
+    <line x1="300" y1="45" x2="300" y2="755" />
+    <line x1="325" y1="45" x2="325" y2="755" />
+    <line x1="350" y1="45" x2="350" y2="755" />
+    <line x1="375" y1="45" x2="375" y2="755" />
+    <line x1="400" y1="45" x2="400" y2="755" />
+    <line x1="425" y1="45" x2="425" y2="755" />
+    <line x1="450" y1="45" x2="450" y2="755" />
+    <line x1="475" y1="45" x2="475" y2="755" />
+    <line x1="500" y1="45" x2="500" y2="755" />
+    <line x1="525" y1="45" x2="525" y2="755" />
+    <line x1="550" y1="45" x2="550" y2="755" />
+    <line x1="45" y1="50" x2="555" y2="50" />
+    <line x1="45" y1="75" x2="555" y2="75" />
+    <line x1="45" y1="100" x2="555" y2="100" />
+    <line x1="45" y1="125" x2="555" y2="125" />
+    <line x1="45" y1="150" x2="555" y2="150" />
+    <line x1="45" y1="175" x2="555" y2="175" />
+    <line x1="45" y1="200" x2="555" y2="200" />
+    <line x1="45" y1="225" x2="555" y2="225" />
+    <line x1="45" y1="250" x2="555" y2="250" />
+    <line x1="45" y1="275" x2="555" y2="275" />
+    <line x1="45" y1="300" x2="555" y2="300" />
+    <line x1="45" y1="325" x2="555" y2="325" />
+    <line x1="45" y1="350" x2="555" y2="350" />
+    <line x1="45" y1="375" x2="555" y2="375" />
+    <line x1="45" y1="400" x2="555" y2="400" />
+    <line x1="45" y1="425" x2="555" y2="425" />
+    <line x1="45" y1="450" x2="555" y2="450" />
+    <line x1="45" y1="475" x2="555" y2="475" />
+    <line x1="45" y1="500" x2="555" y2="500" />
+    <line x1="45" y1="525" x2="555" y2="525" />
+    <line x1="45" y1="550" x2="555" y2="550" />
+    <line x1="45" y1="575" x2="555" y2="575" />
+    <line x1="45" y1="600" x2="555" y2="600" />
+    <line x1="45" y1="625" x2="555" y2="625" />
+    <line x1="45" y1="650" x2="555" y2="650" />
+    <line x1="45" y1="675" x2="555" y2="675" />
+    <line x1="45" y1="700" x2="555" y2="700" />
+    <line x1="45" y1="725" x2="555" y2="725" />
+    <line x1="45" y1="750" x2="555" y2="750" />
+  </g>
+
+  <!-- Layer 3: Double Ornamental Border Frame with Concave Corners -->
+  <g id="frame" fill="none">
+    <rect x="45" y="45" width="510" height="710" stroke="#D8C2A6" stroke-width="1.2" />
+    <path d="M 54 37 L 546 37 A 17 17 0 0 0 563 54 L 563 746 A 17 17 0 0 0 546 763 L 54 763 A 17 17 0 0 0 37 746 L 37 54 A 17 17 0 0 0 54 37 Z" stroke="#C9B294" stroke-width="1.65" stroke-linejoin="round" />
+    <path d="M 62 45 A 17 17 0 0 1 45 62" stroke="#D8C2A6" stroke-width="1.05" />
+    <path d="M 538 45 A 17 17 0 0 0 555 62" stroke="#D8C2A6" stroke-width="1.05" />
+    <path d="M 45 738 A 17 17 0 0 1 62 755" stroke="#D8C2A6" stroke-width="1.05" />
+    <path d="M 555 738 A 17 17 0 0 0 538 755" stroke="#D8C2A6" stroke-width="1.05" />
+  </g>
+
+  <!-- Layer 4: Front Title Plaque (Bold Tooth Name & Arch) -->
+  <g id="title-plaque">
+    <!-- Outer teal-bordered scalloped plaque with side ears -->
+    <path d="M 131 262 L 469 262 Q 482 262 485.5 273.5 L 491 273.5 Q 496 273.5 499.5 279.5 L 512.5 315.5 Q 515 321 512.5 326.5 L 499.5 362.5 Q 496 368.5 491 368.5 L 485.5 368.5 Q 482 380 469 380 L 131 380 Q 118 380 114.5 368.5 L 109 368.5 Q 104 368.5 100.5 362.5 L 87.5 326.5 Q 85 321 87.5 315.5 L 100.5 279.5 Q 104 273.5 109 273.5 L 114.5 273.5 Q 118 262 131 262 Z" fill="#DDEBE4" stroke="#75A3AA" stroke-width="2.4" stroke-linejoin="round" />
+    <!-- Inner warm beige ear accent -->
+    <path d="M 131 269.5 L 469 269.5 Q 478 269.5 481.5 279 L 489 279 Q 492.5 279 495 284 L 506.5 316.5 Q 508 321 506.5 325.5 L 495 358 Q 492.5 363 489 363 L 481.5 363 Q 478 372.5 469 372.5 L 131 372.5 Q 122 372.5 118.5 363 L 111 363 Q 107.5 363 105 358 L 93.5 325.5 Q 92 321 93.5 316.5 L 105 284 Q 107.5 279 111 279 L 118.5 279 Q 122 269.5 131 269.5 Z" fill="#EFE4D2" stroke="#D5BFA3" stroke-width="1.6" stroke-linejoin="round" />
+    <!-- Crisp cream title interior -->
+    <path d="M 132 269.5 L 468 269.5 Q 476 269.5 479.5 279 L 495 321 L 479.5 363 Q 476 372.5 468 372.5 L 132 372.5 Q 124 372.5 120.5 363 L 105 321 L 120.5 279 Q 124 269.5 132 269.5 Z" fill="#FFFDF5" stroke="#D5BFA3" stroke-width="1.6" stroke-linejoin="round" />
+    <!-- Decorative ear dots -->
+    <circle cx="103" cy="321" r="4.2" fill="#FFFDF5" stroke="#C9B294" stroke-width="1.6" />
+    <circle cx="497" cy="321" r="4.2" fill="#FFFDF5" stroke="#C9B294" stroke-width="1.6" />
+  </g>
+
+  <!-- Layer 5: Ornamental Center Divider (Exact Vertical Center y=400) -->
+  <g id="divider">
+    <polygon points="168,400 284,398.4 287,400 284,401.6" fill="#D5BFA3" />
+    <polygon points="432,400 316,398.4 313,400 316,401.6" fill="#D5BFA3" />
+    <path d="M 300 392.2 Q 300.9 399.1 307.8 400 Q 300.9 400.9 300 407.8 Q 299.1 400.9 292.2 400 Q 299.1 399.1 300 392.2 Z" fill="#75A3AA" />
+  </g>
+
+  <!-- Layer 6: Surface Question Pill (Clearly Separated Below Divider) -->
+  <g id="question-pill">
+    <rect x="104" y="424" width="392" height="128" rx="16" ry="16" fill="#DDEBE4" stroke="#80ABB1" stroke-width="2.2" />
+    <rect x="111.5" y="431.5" width="377" height="113" rx="10.5" ry="10.5" fill="#FFFDF2" stroke="#D5BFA3" stroke-width="1.5" />
+  </g>
+
+  <!-- Layer 7: Editable Typography (Direct text-anchor="middle" on each <text>, zero CSS/inheritance) -->
+  <g id="front-text">
+    <text id="tooth-title-1" x="300" y="318.24" text-anchor="middle" font-family="Quicksand" font-size="33.5" font-weight="bold" fill="#0B0B08"><tspan text-anchor="middle">RĂNG CỐI LỚN 1</tspan></text>
+    <text id="tooth-title-2" x="300" y="356.53" text-anchor="middle" font-family="Quicksand" font-size="33.5" font-weight="bold" fill="#0B0B08"><tspan text-anchor="middle">HÀM TRÊN</tspan></text>
+    <text id="surface-question" x="300" y="495.4" text-anchor="middle" font-family="Quicksand Medium" font-size="27.5" font-weight="normal" fill="#141512"><tspan text-anchor="middle">Mặt ngoài?</tspan></text>
+  </g>
+</svg>
